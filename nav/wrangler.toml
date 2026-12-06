@@ -1,0 +1,13 @@
+name = "my-nav"
+main = "src/worker.ts"
+compatibility_date = "2026-11-26"
+# 保留 workers.dev 备用地址，根域名挂了还能从它进
+workers_dev = true
+
+[assets]
+directory = "./public/"
+
+# 绑定根域名：部署时 Cloudflare 自动创建 DNS 记录指向这个 Worker
+[[routes]]
+pattern = "mhzun.top/*"
+zone_name = "mhzun.top"

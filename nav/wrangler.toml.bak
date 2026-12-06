@@ -1,0 +1,6 @@
+name = "my-nav"
+main = "src/worker.ts"
+compatibility_date = "2026-11-26"
+
+[assets]
+directory = "./public/"

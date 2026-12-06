@@ -1,0 +1,7 @@
+{
+  "title": "关于我",
+  "lines": [
+    "这里是个人页的中间内容区。",
+    "编辑 public/personal.json 里的 title 和 lines，就能换成你自己的内容，不用改代码。"
+  ]
+}

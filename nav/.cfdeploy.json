@@ -1,0 +1,9 @@
+{
+  "worker_name": "my-nav",
+  "domain": "mhzun.top",
+  "zone_name": "mhzun.top",
+  "account_id": "1effc2e46375e1a5547e6b851fb9c37e",
+  "zone_id": "da2f404de2f7ebc85f7dd9062d4ee08d",
+  "entry": "src/worker.ts",
+  "assets_dir": "./public"
+}

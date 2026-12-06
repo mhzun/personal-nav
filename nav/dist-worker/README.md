@@ -1,0 +1,1 @@
+This folder contains the built output assets for the worker "my-nav" generated at 2026-11-26T12:59:27.749Z.
