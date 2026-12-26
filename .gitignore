@@ -3,3 +3,13 @@ node_modules/
 *.log
 .env
 nav/.build/
+
+# agent workspace & local deploy state (2026-12-26 cleanup)
+.workbuddy-ai/
+.trae-html-share-packages/
+.screenshots/
+nav/.wrangler/
+nav/.build/
+nav/dist-worker/
+nav/.cfdeploy.json
+*.bak
