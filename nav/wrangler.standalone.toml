@@ -1,0 +1,13 @@
+# 单文件模式：只上传 dist-worker/worker.js，不挂 public/ 目录
+# 用法： npx wrangler deploy --config wrangler.standalone.toml
+name = "my-nav"
+main = "dist-worker/worker.js"
+compatibility_date = "2026-11-26"
+workers_dev = true
+
+# 静态资源已内联进 worker.js，这里刻意不写 [assets]
+# 想改回原模式（public 走 assets 托管）就用 wrangler.toml
+
+[[routes]]
+pattern = "mhzun.top/*"
+zone_name = "mhzun.top"

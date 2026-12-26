@@ -1,9 +1,14 @@
 {
-  "pageTitle": "欢迎访问 Mohuanzun 的主页",
+  "pageTitle": "Mohuanzun · 个人主页",
   "welcomeHome": "欢迎访问 Mohuanzun 的主页",
   "welcomeHomeEn": "WELCOME TO MY HOMEPAGE",
-  "welcomeSearch": "欢迎回来，搜索些什么",
+  "welcomeSearch": "搜索些什么…",
   "welcomeSearchEn": "WELCOME BACK, WHAT ARE YOU SEARCHING FOR",
-  "switchToSearch": "点击此处切换成首页模式",
-  "switchToHome": "点击此处返回个人主页"
+  "switchToSearch": "切换到搜索首页",
+  "switchToHome": "返回个人主页",
+  "heroName": "Mohuanzun",
+  "eyebrow": "MOHUANZUN · PERSONAL SPACE",
+  "tagline": "这里汇总了 Mohuanzun 常用的网站、书签与搜索入口，欢迎随手逛逛。",
+  "navLabel": "个人主页",
+  "searchLabel": "搜索首页"
 }

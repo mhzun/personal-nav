@@ -2,9 +2,15 @@
   "name": "nav",
   "version": "1.0.0",
   "description": "",
+  "type": "module",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "dev": "tsx src/server.ts",
+    "build:worker": "node scripts/build-worker.mjs",
+    "smoke": "node scripts/smoke-test.mjs",
+    "deploy": "wrangler deploy",
+    "deploy:token": "node scripts/deploy-with-token.mjs",
+    "deploy:single": "node scripts/build-worker.mjs && wrangler deploy --config wrangler.standalone.toml"
   },
   "keywords": [],
   "author": "",
